@@ -41,7 +41,7 @@ below. Skip it if the agent did the setup.
 <a href="#4-submit-extended-abstract-dec-4-aoe"><img src="docs/guide/flow/4-submit.svg" alt="Submit the extended abstract" width="760"></a>
 </p>
 
-Click a box to jump to its steps. Each arrow is a review: work with Rosario
+Click a box to jump to its section, then click **Show the steps**. Each arrow is a review: work with Rosario
 until they say **pass**, then go to the next box. You don't run any checks yourself: your
 coding agent checks the paper against the RSS rules whenever it edits it, and whenever you
 tell it you're ready for review or ready to submit.
@@ -49,6 +49,9 @@ The page images below show what the PDF should look like at the end of each stag
 an illustrative example; click an image to enlarge it.
 
 ### 0. Setup (once, about 15 minutes)
+
+<details>
+<summary><b>Show the steps</b></summary>
 
 1. **Join the org.** Accept the invitation to the lab's GitHub org (ask Rosario if you have none).
 2. **Paste the prompt** from [Start here](#start-here-paste-this-prompt-into-your-coding-agent) into your coding agent.
@@ -59,7 +62,12 @@ an illustrative example; click an image to enlarge it.
    Where to find the git URL and token, with screenshots: Overleaf's
    [Git integration guide](https://www.overleaf.com/learn/how-to/Git_integration).
 
+</details>
+
 ### 1. Seedling: the key ideas, by hand
+
+<details>
+<summary><b>Show the steps</b></summary>
 
 <p align="center"><a href="docs/guide/stages/1-seedling-page1.png"><img src="docs/guide/stages/1-seedling-page1.png" alt="Seedling draft, page 1: only the key-ideas box of each section, filled in" width="400"></a></p>
 <p align="center"><sub>Seedling, page 1: only the key ideas. The template starts with a prompt and <code>...</code> on every bullet; you replace each <code>...</code> by hand.</sub></p>
@@ -77,7 +85,12 @@ The PDF shows only a key-ideas box per section.
 - **On pass, the key ideas are LOCKED.** Change `\paperstage{seedling}` to `{sapling}`.
   Changing a key idea after this needs Rosario's OK.
 
+</details>
+
 ### 2. Sapling: the sections, fitted to the locked key ideas
+
+<details>
+<summary><b>Show the steps</b></summary>
 
 <p align="center"><a href="docs/guide/stages/2-sapling-page1.png"><img src="docs/guide/stages/2-sapling-page1.png" alt="Sapling draft, page 1: key ideas above the prose, hero figure top right" width="380"></a> <a href="docs/guide/stages/2-sapling-page2.png"><img src="docs/guide/stages/2-sapling-page2.png" alt="Sapling draft, page 2: system overview figure on top, then the algorithm" width="380"></a></p>
 <p align="center"><sub>Sapling, pages 1 and 2: the prose under each key-ideas box, the hero figure at the top right of page 1, the system overview across the top of page 2, then the algorithm.</sub></p>
@@ -104,7 +117,12 @@ memory. RSS desk-rejects papers with made-up citations.
   until they say **pass**. The agent's check covers the figure placement, image
   resolution, reference count, anonymity and page limit.
 
+</details>
+
 ### 3. Self-review: review your paper like an RSS reviewer
+
+<details>
+<summary><b>Show the steps</b></summary>
 
 <p align="center"><a href="docs/guide/stages/3-self-review.png"><img src="docs/guide/stages/3-self-review.png" alt="Self-review page: score tables with the chosen row highlighted, and written justifications" width="400"></a></p>
 <p align="center"><sub>The self-review page at the end of the draft PDF: pick a row in each table, then justify it in your own words.</sub></p>
@@ -119,7 +137,12 @@ in the Overleaf PDF to jump to the line you edit.
 3. **Tick the reviewer checklist** (anonymity, formatting, references) only after checking.
 4. **Review:** tell your agent you're ready for review, then Rosario, until **pass**.
 
+</details>
+
 ### 4. Submit (extended abstract: Dec 4, AoE)
+
+<details>
+<summary><b>Show the steps</b></summary>
 
 <p align="center"><a href="docs/guide/stages/4-submission-page1.png"><img src="docs/guide/stages/4-submission-page1.png" alt="Submission PDF, page 1: key ideas and authors-only pages removed" width="400"></a></p>
 <p align="center"><sub><code>\paperview{submission}</code>: exactly what RSS receives. The key ideas, light-red marks and authors-only pages are gone.</sub></p>
@@ -130,6 +153,8 @@ checks every RSS rule (including that every reference exists), and tells you whe
 is ready. You upload it to RSS; then the agent marks that version and switches back to the
 draft view. After RSS sends the Extension Charter (Feb 26), the
 paper moves to the branching stage, then evergreen for the final paper.
+
+</details>
 
 ## About this repo
 

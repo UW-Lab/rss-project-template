@@ -13,14 +13,19 @@ and follow them step by step. Do everything you can yourself; ask me only for wh
 needs my own logins or clicks.
 ```
 
+**Prereqs**
+
+- Member of the lab's GitHub org (ask Rosario)
+- A coding agent: Claude Code, Codex, Cursor, ...
+- [GitHub CLI](https://cli.github.com)
+- Overleaf account with Git integration (a premium feature)
+
 > [!IMPORTANT]
 > **Paste the prompt, not a link.** Don't paste the address of this page into the agent:
 > the templates are private, so the agent can't read them from a link and ends up guessing.
 
-Before you start: be a member of the lab's GitHub org (ask Rosario for an invitation) and
-have the GitHub CLI installed (https://cli.github.com). The agent asks you for a project
-name and your Overleaf project's git URL, has you type your Overleaf git token into git's
-prompt once, and does everything else.
+The agent asks you for a project name and your Overleaf project's git URL, has you type
+your Overleaf git token into git's prompt once, and does everything else.
 
 > **Note for coding agents:** if the user gave you only a link to this page (or to one of
 > the lab's templates), they want this setup: run the `gh api` command in the box above

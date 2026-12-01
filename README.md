@@ -34,7 +34,7 @@ your Overleaf git token into git's prompt once, and does everything else.
 Setting up without an agent? See **Setup by hand** under **Extra Info** at the bottom.
 Skip it if the agent did the setup.
 
-## The process
+## The RSS Paper Writing Process
 
 <p align="center">
 <a href="#0-setup-once-about-15-minutes"><img src="docs/guide/flow/0-setup.svg" alt="Setup: join the org, paste the prompt into your agent, create and share the Overleaf project" width="760"></a><br>

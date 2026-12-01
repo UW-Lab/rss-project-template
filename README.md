@@ -1,6 +1,4 @@
-# rss-project-template
-
-## Start here: paste this prompt into your coding agent
+# :rotating_light: START HERE - PASTE PROMPT TO AGENT
 
 This is the only setup step. **Copy the text in the box below** (hover over the box and
 click the copy icon at its top right), then paste it into your coding agent (Claude Code,
@@ -51,7 +49,7 @@ an illustrative example; click an image to enlarge it.
 ### 0. Setup (once, about 15 minutes)
 
 1. **Join the org.** Accept the invitation to the lab's GitHub org (ask Rosario if you have none).
-2. **Paste the prompt** from [Start here](#start-here-paste-this-prompt-into-your-coding-agent) into your coding agent.
+2. **Paste the prompt** from [START HERE](#-start-here---paste-prompt-to-agent) into your coding agent.
    It makes `rss27-<project>` (paper, ideas, experiments, artifacts) and `rss27-<project>-code`.
 3. **Overleaf.** The agent asks you to create a blank Overleaf project and a git token
    (you type the token into git's prompt, never into the chat). Then:

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="386" viewBox="0 0 880 386" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<style>
+  .box { fill: #f6f8fa; stroke: #d0d7de; }
+  .group { fill: none; stroke: #8b949e; stroke-dasharray: 5 4; }
+  .title { font-size: 15px; font-weight: 600; fill: #1f2328; }
+  .link { font-size: 15px; font-weight: 600; fill: #0969da; text-decoration: underline; }
+  .more { font-size: 11.5px; fill: #0969da; }
+  .body { font-size: 13px; fill: #59636e; }
+  .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
+  .edge { stroke: #59636e; stroke-width: 1.6; }
+  .arrowfill { fill: #59636e; }
+  .chk { fill: #eaeef2; }
+  .code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; fill: #1f2328; }
+  .codenote { font-size: 11.5px; fill: #1a7f37; font-weight: 600; }
+  .thumbframe { fill: none; stroke: #8c959f; }
+  .pill { fill: #fff8c5; stroke: #d4a72c; }
+  .pilltext { font-size: 12.5px; font-weight: 600; fill: #7d4e00; }
+  .loop { fill: none; stroke: #d4a72c; stroke-width: 1.4; stroke-dasharray: 4 3; }
+  .loopfill { fill: #d4a72c; }
+  .looptext { font-size: 11.5px; font-style: italic; fill: #9a6700; }
+  .passtext { font-size: 11.5px; font-weight: 600; fill: #1a7f37; }
+  @media (prefers-color-scheme: dark) {
+    .box { fill: #161b22; stroke: #30363d; }
+    .title { fill: #e6edf3; }
+    .link, .more { fill: #4493f8; }
+    .body { fill: #9198a1; }
+    .edge { stroke: #9198a1; }
+    .arrowfill { fill: #9198a1; }
+    .chk { fill: #21262d; }
+    .code { fill: #e6edf3; }
+    .codenote { fill: #3fb950; }
+    .thumbframe { stroke: #484f58; }
+    .pill { fill: #2e2a16; stroke: #bb8009; }
+    .pilltext { fill: #e3b341; }
+    .looptext { fill: #d29922; }
+    .passtext { fill: #3fb950; }
+  }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="arrowfill"/></marker>
+  <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="loopfill"/></marker>
+</defs>
+<rect x="120" y="6" width="720" height="304" rx="14" class="group"/>
+<text x="140" y="32" class="tag" fill="#8b949e">SETUP (ONCE, ABOUT 15 MIN)</text>
+<text x="820" y="32" class="more" text-anchor="end">click for the steps</text>
+<rect x="140" y="46" width="680" height="68" rx="10" class="box"/>
+<rect x="140" y="46" width="7" height="68" rx="3" fill="#8b949e"/>
+<text x="162" y="73" class="title" text-anchor="start">1  Join the org</text>
+<text x="162" y="95" class="body" text-anchor="start">Accept the invite to the lab&#x27;s GitHub org</text>
+<line x1="480" y1="114" x2="480" y2="134" class="edge" marker-end="url(#a)"/>
+<rect x="140" y="136" width="680" height="68" rx="10" class="box"/>
+<rect x="140" y="136" width="7" height="68" rx="3" fill="#8b949e"/>
+<text x="162" y="163" class="title" text-anchor="start">2  Paste the Start-here prompt into your coding agent</text>
+<text x="162" y="185" class="body" text-anchor="start">It creates your project repos and puts the paper into Overleaf</text>
+<line x1="480" y1="204" x2="480" y2="224" class="edge" marker-end="url(#a)"/>
+<rect x="140" y="226" width="680" height="68" rx="10" class="box"/>
+<rect x="140" y="226" width="7" height="68" rx="3" fill="#8b949e"/>
+<text x="162" y="253" class="title" text-anchor="start">3  Create the Overleaf project and share it</text>
+<text x="162" y="275" class="body" text-anchor="start">Blank project + git token; Share &gt; rosario@cs.uw.edu &gt; Can edit</text>
+<line x1="480" y1="310" x2="480" y2="384" class="edge" marker-end="url(#a)"/>
+<rect x="315" y="332" width="330" height="30" rx="15" class="pill"/>
+<text x="480" y="352" class="pilltext" text-anchor="middle">work with Rosario until pass</text>
+<path d="M 315 347 H 84 Q 72 347 72 335 V 40 Q 72 28 84 28 H 117" class="loop" marker-end="url(#b)"/>
+<text x="64" y="184" class="looptext" text-anchor="end">revise</text>
+<text x="490" y="379" class="passtext" text-anchor="start">pass</text>
+</svg>

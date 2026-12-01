@@ -1,0 +1,14 @@
+id = "A0001"
+title = "EXAMPLE: UR5e + Robotiq gripper placing a nut (placeholder hero photo from the SGS paper)"
+type = "photo"
+created = "2026-11-29"
+by = "rss-project-template"
+tags = ["hero-candidate", "hardware", "website"]
+used_in = ["paper:fig:robot"]
+notes = "Placeholder from the SGS project page (sgs-rl.github.io, reel5.jpg); replace with this paper's own hero photo"
+
+[[files]]
+name = "sgs_robot.jpg"
+uri = "repo:artifacts/files/A0001/sgs_robot.jpg"
+sha256 = "ea5b4ab704d6a93912214fba33adb4dad64e15eafb135cb244fdfc6c91fe0761"
+bytes = 57210

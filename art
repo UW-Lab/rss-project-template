@@ -1,0 +1,3 @@
+#!/bin/sh
+# Artifact registry CLI: ./art --help
+exec python3 "$(dirname "$0")/tools/art.py" "$@"

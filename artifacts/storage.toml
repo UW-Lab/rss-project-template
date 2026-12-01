@@ -1,0 +1,8 @@
+# Where artifact files live. See tools/art.py.
+[repo]
+max_mb = 20           # files up to this size are committed under artifacts/files/
+warn_total_mb = 1000  # `art check` warns past this: time to migrate to the lab server
+
+[lab]
+# Set when the lab server exists, then: ./art migrate --to lab --over 5 --apply
+root = ""             # e.g. "user@labserver:/data/projects/rss27-paper"

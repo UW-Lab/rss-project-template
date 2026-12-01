@@ -1,0 +1,9 @@
+title = "What this run tests, in one line"
+date = "YYYY-MM-DD"
+question = "Which idea or hypothesis this tests (link the note in ideas/)"
+code = "code@<commit>"          # git -C code rev-parse --short HEAD
+config = ""                     # path in code/ or the command line used
+tracker = ""                    # e.g. W&B run or sweep URL
+status = "planned"              # planned | running | done | failed
+outcome = ""                    # one or two sentences once done: supported / refuted / inconclusive, and why
+artifacts = []                  # e.g. ["A0012"]
